@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop IQ | The Future of Agriculture Software</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Sticky Intro Environment -->
+    <div class="hero-wrapper">
+        <div class="sticky-scene">
+            <div id="three-canvas-container"></div>
+            
+            <div class="hero-content">
+                <!-- Side 1: Problem -->
+                <div class="hero-side side-left">
+                    <p style="text-transform: uppercase; letter-spacing: 3px; font-weight: 700; color: var(--text-muted); margin-bottom: 10px;">Problem Statement</p>
+                    <h1 class="problem-text">Ancient Methods. <br>Modern Crisis.</h1>
+                    <p>Farmers face unpredictable weather, vanishing soil health, and volatile market prices without adequate data.</p>
+                </div>
+
+                <!-- Side 2: Solution -->
+                <div class="hero-side side-right">
+                    <p style="text-transform: uppercase; letter-spacing: 3px; font-weight: 700; color: var(--primary); margin-bottom: 10px;">Protection Software</p>
+                    <h1 class="solution-text">CROP IQ. <br>Future Yields.</h1>
+                    <p>Our advanced agriculture intelligence software empowers the next generation of farmers with satellite diagnostics and AI.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Statistics / Impact Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3 class="stat-number">1.2M+</h3>
+                <p>Acres Monitored</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">98%</h3>
+                <p>Weather Accuracy</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">50k+</h3>
+                <p>Active Farmers</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number">20+</h3>
+                <p>Crop Models</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Home & Weather -->
+    <section class="section">
+        <div class="section-header">
+            <h2>01. Intelligent Dashboard</h2>
+            <p>A central hub for hyper-local agricultural data, updated in real-time from satellite and atmospheric networks to give you unparalleled situational awareness.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/weather_agri_dashboard_1773850036762.png" alt="Weather Dashboard">
+                </div>
+                <h3>Live Weather AI</h3>
+                <p>Precise data on Temperature, Humidity, Air Quality, and Wind Speed to guide daily operations. Machine learning models predict local micro-climates.</p>
+            </div>
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/agriculture_satellite_analysis_1773850013337.png" alt="Agriculture Updates">
+                </div>
+                <h3>Lively Updates</h3>
+                <p>Global agriculture trends and local alerts delivered directly to your home screen. Stay ahead of supply chain disruptions and weather anomalies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Soil & Satellite -->
+    <section class="section">
+        <div class="section-header">
+            <h2>02. Satellite Biometrics</h2>
+            <p>Integrated with Google Earth Engine (GEE) to provide live geospatial diagnostics across the globe. Precision farming from space.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/agriculture_satellite_analysis_1773850013337.png" alt="Satellite Map">
+                </div>
+                <h3>Lively Demonstrated Map</h3>
+                <p>Search any location world-wide or use the "My Location" tab. Satellite telemetry updates soil health and live temperature data directly on the map interface.</p>
+            </div>
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/agriculture_satellite_analysis_1773850013337.png" alt="Crop Recommendation">
+                </div>
+                <h3>Lively Updated Recommendations</h3>
+                <p>Features include confidence levels, primary risk identification, and tailored "top 3 crops". The Top 1 crop data is lively-updated based on shifting satellite telemetry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Market Insights -->
+    <section class="section">
+        <div class="section-header">
+            <h2>03. Market Intelligence</h2>
+            <p>Direct integration with Agmarknet (India) and global commodity APIs for transparent, open-source market data.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/market_prices_chart_1773850059299.png" alt="Live Prices">
+                </div>
+                <h3>Real-time Price Tracking</h3>
+                <p>Includes minimum, maximum, and modal prices for thousands of commodities. Essential for timing your harvest sales and maximizing profit margins.</p>
+            </div>
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/market_prices_chart_1773850059299.png" alt="Market Demand">
+                </div>
+                <h3>Demanded Crops</h3>
+                <p>Visual indicators showing which crops are trending in high demand across national and regional markets, helping you plan next season's seed acquisitions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Agri IQ Engine -->
+    <section class="section agri-iq-section">
+        <div class="section-header">
+            <h2>04. Agri IQ Neural Core</h2>
+            <p style="color: #cbd5e1;">Four specialized intelligence tracks designed for every agricultural scenario. Our proprietary deep learning engine processes millions of data points.</p>
+        </div>
+        <div class="agri-iq-grid">
+            <div class="sub-bar-card">
+                <h4>Based on Crops</h4>
+                <p>Select State, District, and Village. Analyzes soil vs crop compatibility, confidence levels, primary risks, and backup crops. Includes <b>Decision Explanations</b> and star ratings. Saved plans sync to the Home Page bottom.</p>
+            </div>
+            <div class="sub-bar-card">
+                <h4>Based on Seasons</h4>
+                <p>Kharif, Rabi, and Zaid optimization. Linked with official <b>AI Surveys</b> and regional soil telemetry to recommend the top 3 highest-yield crops for the current climate.</p>
+            </div>
+            <div class="sub-bar-card">
+                <h4>Based on Water</h4>
+                <p>Powered by Tomorrow.io. Classifies water availability (High/Medium/Low) by State/District/Village. Recommends crops specifically adapted to current regional water resources.</p>
+            </div>
+            <div class="sub-bar-card">
+                <h4>Scenario Engine</h4>
+                <p>The ultimate optimizer. Factors in: Labour work (L/M/H), Investment (₹20k - ₹1L+), Yield Period (3mo+), and Terrain. Displays Top 3 crops with <b>Market Demand</b> and current Agmarknet prices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Profile & Sync -->
+    <section class="section">
+        <div class="section-header">
+            <h2>05. Profile & Identity Sync</h2>
+            <p>A unified user experience where settings and insights propagate across the entire platform seamlessly.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/user_profile_identity_1773850956699.png" alt="Profile Settings">
+                </div>
+                <h3>Dynamic Identity</h3>
+                <p>Changing your name or location in the profile tab instantly updates the Home Page top corner header for a personalized experience.</p>
+            </div>
+            <div class="card">
+                <div class="ui-visual">
+                    <img src="assest/saved_agricultural_plans_1773850977699.png" alt="Saved Plans">
+                </div>
+                <h3>Plan Persistence</h3>
+                <p>Any plan generated in the Agri IQ engine and "Saved" will appear in the home page bottom shelf for quick access and implementation in the field.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+        <div class="section-header">
+            <h2>06. Success Stories</h2>
+            <p>See how our intelligence network is transforming harvests globally and securing farmer livelihoods.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="card testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Crop IQ predicted a severe drought 3 weeks in advance. We switched to drought-resistant sorghum and saved our entire season's revenue. Unbelievable technology."</p>
+                <div class="author-info">
+                    <h4>Rajesh Kumar</h4>
+                    <p>Commercial Farmer, Punjab</p>
+                </div>
+            </div>
+            <div class="card testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"The satellite biometrics are incredible. I can see my soil nitrogen levels from my phone without leaving the house. It's truly futuristic agriculture."</p>
+                <div class="author-info">
+                    <h4>Sarah Jenkins</h4>
+                    <p>Agri-Tech Consultant, California</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing-section">
+        <div class="section-header" style="margin: 0 auto 70px auto; text-align: center;">
+            <h2>07. Neural Access Plans</h2>
+            <p style="padding: 0;">Choose the intelligence tier that fits your operation scale.</p>
+        </div>
+        <div class="feature-grid" style="max-width: 900px; margin: 0 auto;">
+            <div class="card pricing-card">
+                <h3>Basic Node</h3>
+                <h2 class="price">Free</h2>
+                <ul class="pricing-features">
+                    <li>Live Weather AI</li>
+                    <li>Basic Market Prices</li>
+                    <li>Daily Notifications</li>
+                </ul>
+                <button class="primary-btn outline-btn">Start Free</button>
+            </div>
+            <div class="card pricing-card premium-tier">
+                <div class="popular-badge">Most Advanced</div>
+                <h3>Neural Pro</h3>
+                <h2 class="price">₹499<span style="font-size: 1.2rem; color: var(--text-muted); font-weight: 400;">/mo</span></h2>
+                <ul class="pricing-features">
+                    <li>Satellite Biometrics (GEE)</li>
+                    <li>Agri IQ Scenario Engine</li>
+                    <li>Predictive Yield Modeling</li>
+                    <li>24/7 Priority Support</li>
+                </ul>
+                <button class="primary-btn">Upgrade to Pro</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-section">
+        <h2 style="font-size: 4.5rem; color: #fff; text-shadow: 0 0 30px rgba(0, 242, 96, 0.4); margin-bottom: 20px; font-weight: 900; letter-spacing: -2px;">The Future is Green.</h2>
+        <p style="color: var(--text-muted); max-width: 750px; margin: 0 auto 40px; font-size: 1.3rem; line-height: 1.8;">Crop IQ isn't just an app; it's a protection software for our global food security. Join the revolution today.</p>
+        <button class="primary-btn">Download Full Presentation</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CROP IQ | Agriculture Intelligence Platform</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Support</a>
+        </div>
+    </footer>
+
+    <!-- Three.js Intro Logic -->
+    <script>
+        let scene, camera, renderer, globe;
+        const container = document.getElementById('three-canvas-container');
+
+        function initThree() {
+            scene = new THREE.Scene();
+            camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+            camera.position.z = 18;
+
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(container.clientWidth, container.clientHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            container.appendChild(renderer.domElement);
+
+            const loader = new THREE.TextureLoader();
+
+            // 1. Realistic Earth Core
+            const coreGeo = new THREE.SphereGeometry(8, 64, 64);
+            const coreMat = new THREE.MeshPhongMaterial({
+                map: loader.load('https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg'),
+                specularMap: loader.load('https://threejs.org/examples/textures/planets/earth_specular_2048.jpg'),
+                bumpMap: loader.load('https://threejs.org/examples/textures/planets/earth_normal_2048.jpg'),
+                bumpScale: 0.1,
+                shininess: 25
+            });
+            globe = new THREE.Mesh(coreGeo, coreMat);
+            scene.add(globe);
+
+            // 2. Cloud Layer
+            const cloudGeo = new THREE.SphereGeometry(8.15, 64, 64);
+            const cloudMat = new THREE.MeshPhongMaterial({
+                map: loader.load('https://threejs.org/examples/textures/planets/earth_clouds_1024.png'),
+                transparent: true,
+                opacity: 0.8
+            });
+            const clouds = new THREE.Mesh(cloudGeo, cloudMat);
+            globe.add(clouds);
+
+            // 3. Atmospheric Glow (Outer)
+            const glowGeo = new THREE.SphereGeometry(9, 64, 64);
+            const glowMat = new THREE.MeshBasicMaterial({
+                color: 0x93c5fd, // Light blue atmosphere
+                transparent: true,
+                opacity: 0.15,
+                side: THREE.BackSide
+            });
+            const atmosphere = new THREE.Mesh(glowGeo, glowMat);
+            scene.add(atmosphere);
+
+            // Lights
+            const ambient = new THREE.AmbientLight(0xffffff, 0.3);
+            scene.add(ambient);
+            const sun = new THREE.DirectionalLight(0xffffff, 1.2);
+            sun.position.set(50, 20, 50);
+            scene.add(sun);
+
+            animate();
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            globe.rotation.y += 0.002;
+            globe.rotation.x += 0.001;
+            renderer.render(scene, camera);
+        }
+
+        initThree();
+
+        // GSAP Scroll Animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Initial State
+        gsap.set(".hero-side", { opacity: 0 });
+        gsap.set(globe.scale, { x: 1.5, y: 1.5, z: 1.5 });
+
+        const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: ".hero-wrapper",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 1.5,
+            }
+        });
+
+        // Intro Flip Logic - Start from Green Earth
+        tl.to(".side-left", { opacity: 1, x: 0, duration: 1.5, ease: "power2.out" })
+          .to(".side-left", { opacity: 0, x: -100, duration: 1, delay: 0.5 })
+          .to(globe.rotation, { y: Math.PI, duration: 2.5, ease: "power2.inOut" }, "<")
+          .to(globe.scale, { x: 1, y: 1, z: 1, duration: 2 }, "<")
+          .to(".side-right", { opacity: 1, x: 0, duration: 1.5, ease: "power2.out" }, ">-0.5")
+          .to(globe.position, { y: 2, duration: 1 }, "<")
+
+        // Section Entrances
+        gsap.utils.toArray('.section').forEach((section, i) => {
+            gsap.from(section.querySelectorAll('.card, .sub-bar-card, .stat-item'), {
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 80%",
+                },
+                opacity: 0,
+                y: 60,
+                duration: 1.2,
+                stagger: 0.2,
+                ease: "power3.out"
+            });
+        });
+
+        // Stats grid custom animation if not caught by section above
+        gsap.from(".stat-item", {
+            scrollTrigger: {
+                trigger: ".stats-section",
+                start: "top 85%",
+            },
+            opacity: 0,
+            y: 40,
+            duration: 1,
+            stagger: 0.2,
+            ease: "back.out(1.5)"
+        });
+
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+    </script>
+</body>
+</html>
